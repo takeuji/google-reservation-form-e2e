@@ -80,7 +80,7 @@ const guests = [
 
         await fillFormField(page, '会衆名 必須の質問', selectedGuest.congregation);
         await fillFormField(page, '予約者　 氏名 必須の質問', selectedGuest.name);
-        await fillFormField(page, '予約者　 氏名（カナ） 必須の質問', selectedGuest.name);
+        await fillFormField(page, '予約者　 氏名（カナ） 必須の質問', selectedGuest.nameKana);
         await fillFormField(page, '年齢', selectedGuest.age);
         await fillFormField(page, '郵便番号 必須の質問', selectedGuest.postalCode);
         await fillFormField(page, '住所 必須の質問', selectedGuest.address);
